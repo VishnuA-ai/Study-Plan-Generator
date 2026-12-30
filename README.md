@@ -1,59 +1,190 @@
-# 🎓 Study Plan Generator
 
-Generate personalized study plans, learning roadmaps, and revision schedules using AI.
 
-## 🚀 Overview
+\<div align="center">
 
-Study Plan Generator helps students, professionals, and self-learners create structured learning plans based on their goals, available study time, experience level, and learning preferences.
+# AI LINKEDIN POST GENERATOR
 
-Instead of spending hours planning what to learn next, users can generate a complete roadmap in seconds.
+### Create Engaging Professional Content with Generative AI
 
----
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=00D9FF&center=true&vCenter=true&width=650&lines=Create+Better+LinkedIn+Posts.;Build+Your+Personal+Brand.;Write+With+AI+Intelligence](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1200\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Create+Better+LinkedIn+Posts.;Build+Your+Personal+Brand.;Write+With+AI+Intelligence)." alt="Typing animation"/>
 
-## ✨ Features
+\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Groq-AI-000000?style=for-the-badge](https://img.shields.io/badge/Groq-AI-000000?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Llama_3.3-70B-00D9FF?style=for-the-badge](https://img.shields.io/badge/Llama_3.3-70B-00D9FF?style=for-the-badge)"/> \</p>
 
-* AI-powered study plan generation
-* Personalized learning roadmaps
-* Daily study schedules
-* Weekly milestones
-* Revision strategies
-* Final learning checklist
-* Multiple study styles
-* Download study plans
-* Modern dark-themed UI
+**Transform your ideas into professional LinkedIn content with AI.**
+
+\</div>
 
 ---
 
-## 🎯 Supported Learning Styles
+## Overview
 
-* Theory First
-* Practice First
-* Balanced Learning
-* Project-Based Learning
+AI LinkedIn Post Generator is an AI-powered content creation application designed to help students, developers, founders and professionals generate engaging LinkedIn posts.
 
----
+Built using Python and Streamlit, the application integrates the Groq API with Llama 3.3 70B Versatile to generate content based on user-defined topics, writing tones, target audiences and post lengths.
 
-## 📚 Supported Levels
+The generated content includes an attention-grabbing opening, post body, call to action and relevant hashtags.
 
-* Beginner
-* Intermediate
-* Advanced
+## Key Features
 
----
+- AI-powered LinkedIn post generation.
+- Multiple writing tones.
+- Audience-specific content generation.
+- Short, medium and long post formats.
+- Attention-grabbing hooks.
+- Call-to-action generation.
+- Relevant hashtag suggestions.
+- Downloadable post content.
+- Dark-themed user interface.
 
-## 🛠️ Tech Stack
+## Supported Writing Tones
 
-* Python
-* Streamlit
-* Groq API
-* Python Dotenv
+| Tone              | Purpose                         |
+| ----------------- | ------------------------------- |
+| Professional      | Business-oriented communication |
+| Technical         | Technology-focused content      |
+| Storytelling      | Narrative-based posts           |
+| Personal Branding | Professional identity building  |
+| Motivational      | Inspirational communication     |
 
----
+## Supported Audiences
 
-## 📂 Project Structure
+- Recruiters
+- Developers
+- Students
+- Founders
+- General audience
 
-```text
-study-plan-generator/
+## System Workflow
+
+```
+       ENTER POST TOPIC
+              |
+              v
+       SELECT WRITING TONE
+              |
+              v
+       SELECT TARGET AUDIENCE
+              |
+              v
+        CHOOSE POST LENGTH
+              |
+              v
+          GROQ API
+              |
+              v
+       LLAMA 3.3 70B
+              |
+              v
+       AI-GENERATED POST
+              |
+              v
+        VIEW / DOWNLOAD
+```
+
+## Technology Stack
+
+| Technology              | Purpose                   |
+| ----------------------- | ------------------------- |
+| Python                  | Application development   |
+| Streamlit               | Interactive web interface |
+| Groq API                | AI inference              |
+| Llama 3.3 70B Versatile | Language model            |
+| python-dotenv           | Environment configuration |
+
+## Installation
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/VishnuA-ai/Linkedin-Post-Generator.git
+cd Linkedin-Post-Generator
+```
+
+### 2. Create a virtual environment
+
+```
+python -m venv venv
+```
+
+### 3. Activate the environment
+
+Windows:
+
+```
+venv\Scripts\activate
+```
+
+Linux / macOS:
+
+```
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 5. Configure API credentials
+
+Create a `.env` file:
+
+```
+GROQ_API_KEY=your_groq_api_key
+```
+
+Get an API key from [Groq Console](https://console.groq.com/).
+
+### 6. Run the application
+
+```
+streamlit run app.py
+```
+
+## How to Use
+
+1. Enter your LinkedIn post topic.
+2. Select your preferred writing tone.
+3. Choose your target audience.
+4. Select the post length.
+5. Click **Generate LinkedIn Post**.
+6. Review and download the generated content.
+
+## Example
+
+**Input:**
+
+```
+Topic: Building AI Projects as a Student
+Tone: Personal Branding
+Audience: Recruiters
+Length: Medium
+```
+
+**Illustrative output:**
+
+```
+Building AI projects during college is more
+than just writing code.
+
+It is about understanding real problems,
+experimenting with ideas and developing
+solutions that create value.
+
+Every project is an opportunity to learn.
+
+What are you building today?
+
+#ArtificialIntelligence
+#MachineLearning
+#StudentDeveloper
+```
+
+## Project Structure
+
+```
+Linkedin-Post-Generator/
 │
 ├── app.py
 ├── requirements.txt
@@ -62,122 +193,23 @@ study-plan-generator/
 └── assets/
 ```
 
----
+## Security
 
-## ⚙️ Installation
+- Keep API keys in environment variables.
+- Never upload `.env` files.
+- Do not expose API credentials in public repositories.
+- Review generated content before publishing.
 
-Clone the repository:
+## Future Improvements
 
-```bash
-git clone https://github.com/VishnuA-ai/Study-Plan-Generator.git
-cd Study-Plan-Generator
-```
+- LinkedIn content calendar.
+- Carousel content generation.
+- Personal brand assistant.
+- Multi-language content generation.
+- Post performance analysis.
+- Advanced content customization.
 
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Create a `.env` file:
-
-```env
-GROQ_API_KEY=your_groq_api_key
-```
-
----
-
-## ▶️ Run Locally
-
-```bash
-streamlit run app.py
-```
-
----
-
-## 📖 How It Works
-
-1. Enter your learning goal.
-2. Select your current skill level.
-3. Choose study duration.
-4. Set daily study hours.
-5. Select a learning style.
-6. Generate your personalized study roadmap.
-
----
-
-## 💡 Example
-
-### Input
-
-```text
-Goal: Master Python for Data Science
-
-Level: Beginner
-
-Hours Per Day: 3
-
-Duration: 30 Days
-
-Study Style: Project Based
-```
-
-### Output
-
-```text
-Week 1:
-- Python Basics
-- Variables and Data Types
-- Functions
-
-Week 2:
-- NumPy
-- Pandas
-- Data Cleaning
-
-Week 3:
-- Data Visualization
-- Matplotlib
-- Seaborn
-
-Week 4:
-- Mini Projects
-- Revision
-- Final Assessment
-```
-
----
-
-## 🎯 Use Cases
-
-* College Students
-* Competitive Exam Preparation
-* Skill Development
-* Certification Preparation
-* Interview Preparation
-* Self-Learning Roadmaps
-
----
-
-## 🌟 Future Improvements
-
-* Calendar View
-* Progress Tracking
-* Daily Reminders
-* PDF Export
-* AI Mentor Mode
-* Subject-Specific Templates
-* Study Analytics Dashboard
-
----
-
-## 🌐 Live Demo
-
-Add your Streamlit deployment URL here.
-
----
-
-## 👨‍💻 Author
+## Author
 
 **Vishnu A**
 
@@ -185,4 +217,12 @@ B.Tech Artificial Intelligence & Data Science
 
 Founder, Techvyn Builders
 
-Building AI-powered educational tools, productivity applications, and real-world learning solutions.
+[GitHub Profile](https://github.com/VishnuA-ai)
+
+---
+
+\<div align="center">
+
+**BUILD YOUR BRAND. SHARE YOUR IDEAS. CREATE WITH AI.**
+
+\</div>
